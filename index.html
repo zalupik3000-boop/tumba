@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Прикроватная тумба - 3D модель</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Прикроватная тумба</h1>
+    <p class="subtitle">Трёхмерная модель, созданная в Blockbench</p>
+  </header>
+
+  <main>
+    <section class="viewer-section">
+      <model-viewer
+        id="viewer"
+        src="models/object.glb"
+        alt="3D модель прикроватной тумбы"
+        camera-controls
+        touch-action="pan-y"
+        shadow-intensity="1"
+        exposure="1"
+        auto-rotate="false"
+        interaction-prompt="none">
+      </model-viewer>
+
+      <div class="controls">
+        <button id="toggle-rotate" type="button">Включить автовращение</button>
+      </div>
+      <p class="hint">Вращение - зажать и потянуть мышью/пальцем. Масштаб - колесо мыши или щипок двумя пальцами.</p>
+    </section>
+
+    <section class="info-section">
+      <h2>Описание</h2>
+      <p>
+        Прикроватная тумба с двумя выдвижными ящиками. Корпус и фасады белые,
+        ручки - чёрные. Модель собрана вручную из простых геометрических
+        элементов в редакторе Blockbench.
+      </p>
+
+      <h2>Исходное изображение</h2>
+      <img src="images/photo.jpg" alt="Фотография прикроватной тумбы" class="source-photo">
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
