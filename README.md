@@ -5,22 +5,22 @@
 
 ## Ссылка на опубликованный сайт
 
-https://<ваш-логин>.github.io/<имя-репозитория>/
+https://zalupik3000-boop.github.io/tumba/
 
 ## Структура
 
-- `index.html` — главная страница
-- `style.css` — стили
-- `script.js` — интерактивность (кнопка автовращения)
-- `models/object.glb` — модель для просмотра
-- `source/object.bbmodel` — исходная редактируемая модель
-- `images/photo.jpg` — исходное фото
+  `index.html` — главная страница
+  `style.css` — стили
+  `script.js` — интерактивность (кнопка автовращения)
+  `models/object.glb` — модель для просмотра
+  `source/object.bbmodel` — исходная редактируемая модель
+  `images/photo.jpg` — исходное фото
 
 ## Технологии
 
-- HTML, CSS, JavaScript
-- `<model-viewer>` (Google) для отображения GLB
-- Blockbench (ручное создание модели)
+HTML, CSS, JavaScript
+`<model-viewer>` (Google) для отображения GLB
+Blockbench (ручное создание модели)
 
 ## Запуск локально
 
